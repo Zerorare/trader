@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Backtest outputs
+results/
+
+# Your private market data (the committed sample is synthetic)
+data/*
+!data/sample_demo.csv
