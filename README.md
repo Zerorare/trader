@@ -1,0 +1,2 @@
+# trader
+ai trader
